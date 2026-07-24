@@ -1,0 +1,42 @@
+.settings-panel {
+  max-width: 480px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1.1rem;
+}
+
+.settings-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.settings-field input[type="text"],
+.settings-field select {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.settings-checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+.settings-checkbox label {
+  margin: 0;
+}
+
+.settings-save {
+  flex: 0 0 auto;
+  padding: 0.55rem 1.25rem;
+}
+
+.settings-saved {
+  margin-top: 0.75rem;
+  color: var(--color-success);
+  font-size: 0.85rem;
+}
